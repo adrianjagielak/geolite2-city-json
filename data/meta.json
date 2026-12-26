@@ -1,10 +1,10 @@
 {
   "format": 1,
   "source": "GeoLite2-City",
-  "build_epoch": "2026-12-18T04:35:37.000Z",
-  "networks": 3614668,
-  "distinct_records": 211142,
-  "files": 56393,
+  "build_epoch": "2026-12-22T15:38:52.000Z",
+  "networks": 3607199,
+  "distinct_records": 211299,
+  "files": 56392,
   "schema": {
     "file": "data/<A>/<B>.json is the /16 A.B.0.0/16",
     "r": "array of distinct records used in this /16",
