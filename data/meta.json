@@ -1,9 +1,9 @@
 {
   "format": 1,
   "source": "GeoLite2-City",
-  "build_epoch": "2026-12-25T15:11:13.000Z",
-  "networks": 3609806,
-  "distinct_records": 211371,
+  "build_epoch": "2026-12-29T15:21:20.000Z",
+  "networks": 3608942,
+  "distinct_records": 211353,
   "files": 56391,
   "schema": {
     "file": "data/<A>/<B>.json is the /16 A.B.0.0/16",
